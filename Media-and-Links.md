@@ -24,7 +24,23 @@ Links were supplied by the project author. Access permissions and Jira completio
 
 ## Frontend Screenshots
 
-Planned location: `docs/images/` in the frontend application repository, not in this Wiki checkout. Image embeds will be added once the files exist, avoiding broken images in the README.
+### Available Testing Evidence
+
+The screenshots supplied on 2026-10-28 are stored in this Wiki's `images/` directory and embedded on the [Testing page](https://github.com/hannafr14/Tierras-de-Asturias-Frontend/wiki/Testing). The application repository keeps the source copies in `docs/images/`.
+
+| File | Content |
+|---|---|
+| [frontend-tests.png](https://raw.githubusercontent.com/wiki/hannafr14/Tierras-de-Asturias-Frontend/images/frontend-tests.png) | Vitest: 315 passing tests in 33 files |
+| [frontend-coverage.png](https://raw.githubusercontent.com/wiki/hannafr14/Tierras-de-Asturias-Frontend/images/frontend-coverage.png) | Coverage: 91.48% lines and 86.65% branches; the 90% branch threshold is not met in this snapshot |
+| [frontend-e2e-tests.png](https://raw.githubusercontent.com/wiki/hannafr14/Tierras-de-Asturias-Frontend/images/frontend-e2e-tests.png) | Playwright: 30 passing Chromium checks; the legacy starter test is excluded |
+
+### Available Planning Diagram
+
+[flujo.png](https://raw.githubusercontent.com/wiki/hannafr14/Tierras-de-Asturias-Frontend/images/flujo.png) is the original full-product user-flow diagram. It is embedded in [Architecture: Planned User Flow](https://github.com/hannafr14/Tierras-de-Asturias-Frontend/wiki/Architecture#planned-user-flow), where implemented functionality is distinguished from future plans, including administration and guest-order tracking.
+
+### Planned Application Screenshots
+
+Application screenshots can be stored in `docs/images/` in the frontend application repository. The following files have not yet been supplied and are not embedded.
 
 | File | Content | Priority |
 |---|---|---|
